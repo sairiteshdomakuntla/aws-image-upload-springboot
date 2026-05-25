@@ -1,32 +1,13 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import heroImg from './assets/hero.png'
 import './App.css'
-import axios from 'axios'
+import UserProfiles from './UserProfiles'
+import { ToastProvider } from './Toast'
 
-const userProfiles=()=>{
-  const fetchUserProfiles=()=>{
-    axios.get('http://localhost:8080/api/v1/user-profile').then(res=>{
-      console.log(res);
-    });
-  }
-
-  useEffect(()=>{
-    fetchUserProfiles();
-  }, []);
-
-  return <h1>User Profiles</h1>
-}
-
-function App() {
-  const [count, setCount] = useState(0)
-
+export default function App() {
   return (
-    <div className="App">
-      <UserProfiles />
-    </div>
+    <ToastProvider>
+      <div className="app">
+        <UserProfiles />
+      </div>
+    </ToastProvider>
   )
 }
-
-export default App

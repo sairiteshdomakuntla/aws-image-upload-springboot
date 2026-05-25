@@ -48,6 +48,13 @@
 			<version>1.12.797</version>
 			<scope>compile</scope>
 		</dependency>
+
+		<!-- Magic-byte content-type detection for uploads -->
+		<dependency>
+			<groupId>org.apache.tika</groupId>
+			<artifactId>tika-core</artifactId>
+			<version>2.9.2</version>
+		</dependency>
 	</dependencies>
 
 	<build>
